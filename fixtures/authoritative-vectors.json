@@ -1,0 +1,3151 @@
+{
+  "version": "1.0.0",
+  "description": "地图 API 验证的坐标转换测试数据",
+  "sources": [
+    {
+      "name": "amap_api",
+      "type": "api",
+      "provider": "高德地图",
+      "description": "高德地图坐标转换 API",
+      "apiDoc": "https://lbs.amap.com/api/webservice/guide/api/convert"
+    },
+    {
+      "name": "baidu_api",
+      "type": "api",
+      "provider": "百度地图",
+      "description": "百度地图坐标转换 API",
+      "apiDoc": "https://lbsyun.baidu.com/index.php?title=webapi/guide/changeposition"
+    }
+  ],
+  "transform": [
+    {
+      "id": "amap_wgs84_to_gcj02_beijing_tiananmen",
+      "source": "amap_api",
+      "input": {
+        "lat": 39.908823,
+        "lng": 116.39747,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 39.910225694445,
+        "lng": 116.403712565105,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "北京天安门，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_shanghai_people_square",
+      "source": "amap_api",
+      "input": {
+        "lat": 31.2304,
+        "lng": 121.4737,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 31.228457573785,
+        "lng": 121.478222927518,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "上海人民广场，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_shenzhen_civic_center",
+      "source": "amap_api",
+      "input": {
+        "lat": 22.543096,
+        "lng": 114.057865,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 22.540378960504,
+        "lng": 114.06297905816,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "深圳市民中心，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_guangzhou_canton_tower",
+      "source": "amap_api",
+      "input": {
+        "lat": 23.1085,
+        "lng": 113.3196,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 23.105892198351,
+        "lng": 113.325014105903,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "广州塔，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_001",
+      "source": "amap_api",
+      "input": {
+        "lat": 42.853916,
+        "lng": 118.266751,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 42.856118164063,
+        "lng": 118.273344455296,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 2，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_003",
+      "source": "amap_api",
+      "input": {
+        "lat": 36.804238,
+        "lng": 83.629405,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 36.803815375435,
+        "lng": 83.632091471355,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 4，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_004",
+      "source": "amap_api",
+      "input": {
+        "lat": 35.877879,
+        "lng": 121.518769,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 35.877896592882,
+        "lng": 121.523561197917,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 5，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_005",
+      "source": "amap_api",
+      "input": {
+        "lat": 29.652994,
+        "lng": 96.999604,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 29.650231662327,
+        "lng": 97.000006510417,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 6，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_008",
+      "source": "amap_api",
+      "input": {
+        "lat": 37.939936,
+        "lng": 96.33084,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 37.940386827257,
+        "lng": 96.331561957466,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 9，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_010",
+      "source": "amap_api",
+      "input": {
+        "lat": 20.377868,
+        "lng": 117.699498,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 20.375458713108,
+        "lng": 117.704105902778,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 11，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_011",
+      "source": "amap_api",
+      "input": {
+        "lat": 45.059183,
+        "lng": 112.667737,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 45.060799967448,
+        "lng": 112.675108778212,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 12，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_012",
+      "source": "amap_api",
+      "input": {
+        "lat": 34.063931,
+        "lng": 110.568556,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 34.062306857639,
+        "lng": 110.573693576389,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 13，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_014",
+      "source": "amap_api",
+      "input": {
+        "lat": 37.564345,
+        "lng": 113.804838,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 37.564988878039,
+        "lng": 113.811234537761,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 15，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_015",
+      "source": "amap_api",
+      "input": {
+        "lat": 18.105751,
+        "lng": 119.180186,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 18.104245876737,
+        "lng": 119.184514702691,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 16，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_016",
+      "source": "amap_api",
+      "input": {
+        "lat": 33.282172,
+        "lng": 111.59155,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 33.280256076389,
+        "lng": 111.597354600695,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 17，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_018",
+      "source": "amap_api",
+      "input": {
+        "lat": 42.189749,
+        "lng": 95.814629,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 42.191256781685,
+        "lng": 95.815637478299,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 19，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_019",
+      "source": "amap_api",
+      "input": {
+        "lat": 23.881267,
+        "lng": 107.02471,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 23.878627658421,
+        "lng": 107.028666449653,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 20，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_021",
+      "source": "amap_api",
+      "input": {
+        "lat": 25.883024,
+        "lng": 114.468341,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 25.880057508681,
+        "lng": 114.473382432726,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 22，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_022",
+      "source": "amap_api",
+      "input": {
+        "lat": 22.051719,
+        "lng": 106.698956,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 22.048870171441,
+        "lng": 106.702470974393,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 23，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_024",
+      "source": "amap_api",
+      "input": {
+        "lat": 47.796995,
+        "lng": 124.373435,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 47.799402398004,
+        "lng": 124.380462510851,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 25，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_025",
+      "source": "amap_api",
+      "input": {
+        "lat": 30.274998,
+        "lng": 100.139944,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 30.272454427084,
+        "lng": 100.141374782987,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 26，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_026",
+      "source": "amap_api",
+      "input": {
+        "lat": 33.501104,
+        "lng": 94.860325,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 33.499103461372,
+        "lng": 94.861233723959,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 27，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_029",
+      "source": "amap_api",
+      "input": {
+        "lat": 39.996028,
+        "lng": 94.726048,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 39.99678873698,
+        "lng": 94.727272135417,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 30，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_032",
+      "source": "amap_api",
+      "input": {
+        "lat": 32.463097,
+        "lng": 107.331598,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 32.460966254341,
+        "lng": 107.33632921007,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 33，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_033",
+      "source": "amap_api",
+      "input": {
+        "lat": 30.847953,
+        "lng": 93.74362,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 30.84536187066,
+        "lng": 93.744944661459,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 34，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_035",
+      "source": "amap_api",
+      "input": {
+        "lat": 24.440605,
+        "lng": 113.18655,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 24.437809787327,
+        "lng": 113.192033148872,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 36，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_036",
+      "source": "amap_api",
+      "input": {
+        "lat": 33.806101,
+        "lng": 97.387053,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 33.804571126303,
+        "lng": 97.38784342448,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 37，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_037",
+      "source": "amap_api",
+      "input": {
+        "lat": 38.64922,
+        "lng": 92.121353,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 38.649615342882,
+        "lng": 92.122848849827,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 38，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_038",
+      "source": "amap_api",
+      "input": {
+        "lat": 21.189329,
+        "lng": 110.910793,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 21.186616753473,
+        "lng": 110.91525499132,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 39，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_039",
+      "source": "amap_api",
+      "input": {
+        "lat": 49.559728,
+        "lng": 120.569069,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 49.561480848525,
+        "lng": 120.575505642362,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 40，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_042",
+      "source": "amap_api",
+      "input": {
+        "lat": 27.028969,
+        "lng": 99.626554,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 27.025298936632,
+        "lng": 99.627491048178,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 43，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_043",
+      "source": "amap_api",
+      "input": {
+        "lat": 31.229633,
+        "lng": 79.623693,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 31.226881510417,
+        "lng": 79.62564154731,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 44，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_044",
+      "source": "amap_api",
+      "input": {
+        "lat": 33.919715,
+        "lng": 108.608265,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 33.918012695313,
+        "lng": 108.612705078125,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 45，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_045",
+      "source": "amap_api",
+      "input": {
+        "lat": 37.879646,
+        "lng": 96.294428,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 37.88003499349,
+        "lng": 96.295078125,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 46，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_046",
+      "source": "amap_api",
+      "input": {
+        "lat": 22.864052,
+        "lng": 103.231929,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 22.861198187935,
+        "lng": 103.233679741754,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 47，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_048",
+      "source": "amap_api",
+      "input": {
+        "lat": 48.393818,
+        "lng": 120.030798,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 48.395833062066,
+        "lng": 120.037851833768,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 49，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_051",
+      "source": "amap_api",
+      "input": {
+        "lat": 22.546438,
+        "lng": 116.241066,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 22.543588324653,
+        "lng": 116.245554470487,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 52，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_052",
+      "source": "amap_api",
+      "input": {
+        "lat": 37.315705,
+        "lng": 102.418988,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 37.316302625869,
+        "lng": 102.421077202691,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 53，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_053",
+      "source": "amap_api",
+      "input": {
+        "lat": 22.558722,
+        "lng": 110.148192,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 22.555966254341,
+        "lng": 110.152717556424,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 54，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_054",
+      "source": "amap_api",
+      "input": {
+        "lat": 34.317677,
+        "lng": 79.405471,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 34.315985243056,
+        "lng": 79.407894151476,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 55，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_055",
+      "source": "amap_api",
+      "input": {
+        "lat": 28.298083,
+        "lng": 108.479305,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 28.294742296007,
+        "lng": 108.483590494792,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 56，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_056",
+      "source": "amap_api",
+      "input": {
+        "lat": 32.348141,
+        "lng": 116.702176,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 32.345993923612,
+        "lng": 116.707380642362,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 57，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_058",
+      "source": "amap_api",
+      "input": {
+        "lat": 39.024759,
+        "lng": 94.688849,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 39.025168457032,
+        "lng": 94.689970974393,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 59，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_059",
+      "source": "amap_api",
+      "input": {
+        "lat": 35.578156,
+        "lng": 77.800521,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 35.577296820747,
+        "lng": 77.803045247396,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 60，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_061",
+      "source": "amap_api",
+      "input": {
+        "lat": 29.500057,
+        "lng": 92.800794,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 29.497138400608,
+        "lng": 92.801808539497,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 62，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_063",
+      "source": "amap_api",
+      "input": {
+        "lat": 32.447489,
+        "lng": 101.43182,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 32.445352918837,
+        "lng": 101.433853624132,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 64，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_065",
+      "source": "amap_api",
+      "input": {
+        "lat": 29.815734,
+        "lng": 88.242349,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 29.812866753473,
+        "lng": 88.244708658855,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 66，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_066",
+      "source": "amap_api",
+      "input": {
+        "lat": 41.633944,
+        "lng": 120.185758,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 41.636176215278,
+        "lng": 120.191554633247,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 67，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_069",
+      "source": "amap_api",
+      "input": {
+        "lat": 32.831058,
+        "lng": 112.331814,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 32.829136827257,
+        "lng": 112.337859971789,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 70，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_071",
+      "source": "amap_api",
+      "input": {
+        "lat": 28.43138,
+        "lng": 122.695216,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 28.428121744792,
+        "lng": 122.699217936198,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 72，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_072",
+      "source": "amap_api",
+      "input": {
+        "lat": 39.749189,
+        "lng": 117.710073,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 39.75039686415,
+        "lng": 117.716442057292,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 73，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_073",
+      "source": "amap_api",
+      "input": {
+        "lat": 26.981969,
+        "lng": 92.479265,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 26.978420410157,
+        "lng": 92.480247124566,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 74，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_078",
+      "source": "amap_api",
+      "input": {
+        "lat": 30.814147,
+        "lng": 106.576751,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 30.811505533855,
+        "lng": 106.580518663195,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 79，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_079",
+      "source": "amap_api",
+      "input": {
+        "lat": 35.243344,
+        "lng": 95.066523,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 35.242731119792,
+        "lng": 95.067884385851,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 80，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_081",
+      "source": "amap_api",
+      "input": {
+        "lat": 46.510919,
+        "lng": 131.232781,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 46.51300482856,
+        "lng": 131.240724012587,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 82，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_084",
+      "source": "amap_api",
+      "input": {
+        "lat": 32.937335,
+        "lng": 94.800961,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 32.935093315973,
+        "lng": 94.801978081598,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 85，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_085",
+      "source": "amap_api",
+      "input": {
+        "lat": 40.042534,
+        "lng": 110.921833,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 40.043470052084,
+        "lng": 110.92787217882,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 86，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_089",
+      "source": "amap_api",
+      "input": {
+        "lat": 26.313575,
+        "lng": 111.438275,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 26.310369737414,
+        "lng": 111.443827853733,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 90，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_091",
+      "source": "amap_api",
+      "input": {
+        "lat": 19.127784,
+        "lng": 114.402111,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 19.126267903646,
+        "lng": 114.406846788195,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 92，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_094",
+      "source": "amap_api",
+      "input": {
+        "lat": 44.210038,
+        "lng": 79.078767,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 44.211135796441,
+        "lng": 79.081319715712,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 95，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_096",
+      "source": "amap_api",
+      "input": {
+        "lat": 42.490245,
+        "lng": 122.483941,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 42.492503255209,
+        "lng": 122.489405653212,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 97，高德 API 验证"
+    },
+    {
+      "id": "amap_wgs84_to_gcj02_random_097",
+      "source": "amap_api",
+      "input": {
+        "lat": 40.646087,
+        "lng": 73.230928,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 40.646512044271,
+        "lng": 73.234408637153,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 98，高德 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_beijing_tiananmen",
+      "source": "baidu_api",
+      "input": {
+        "lat": 39.91022649807321,
+        "lng": 116.4037135824225,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 39.91656581865447,
+        "lng": 116.41008645442233,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "北京天安门，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_shanghai_people_square",
+      "source": "baidu_api",
+      "input": {
+        "lat": 31.22845773757727,
+        "lng": 121.47822305927693,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 31.23431059375555,
+        "lng": 121.48478146848606,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "上海人民广场，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_shenzhen_civic_center",
+      "source": "baidu_api",
+      "input": {
+        "lat": 22.54037875229225,
+        "lng": 114.06297895739921,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 22.546037398710155,
+        "lng": 114.06952896308353,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "深圳市民中心，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_guangzhou_canton_tower",
+      "source": "baidu_api",
+      "input": {
+        "lat": 23.105889706962635,
+        "lng": 113.32501130128384,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 23.1116479533619,
+        "lng": 113.33155439698963,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "广州塔，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_beijing_tiananmen",
+      "source": "baidu_api",
+      "input": {
+        "lat": 39.9165658186413,
+        "lng": 116.41008645442567,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 39.91022615510381,
+        "lng": 116.40371402135672,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "北京天安门，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_shanghai_people_square",
+      "source": "baidu_api",
+      "input": {
+        "lat": 31.234310593689997,
+        "lng": 121.484781468503,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 31.228458752869475,
+        "lng": 121.47822281171987,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "上海人民广场，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_shenzhen_civic_center",
+      "source": "baidu_api",
+      "input": {
+        "lat": 22.546037398720113,
+        "lng": 114.06952896308195,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 22.54037864726255,
+        "lng": 114.06297916376822,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "深圳市民中心，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_guangzhou_canton_tower",
+      "source": "baidu_api",
+      "input": {
+        "lat": 23.111647953317377,
+        "lng": 113.33155439699799,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 23.10589020015353,
+        "lng": 113.32501095405269,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "广州塔，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_001",
+      "source": "baidu_api",
+      "input": {
+        "lat": 42.85611056361294,
+        "lng": 118.27333401499126,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 42.861843853369045,
+        "lng": 118.27994654724172,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 2，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_003",
+      "source": "baidu_api",
+      "input": {
+        "lat": 36.803772339683555,
+        "lng": 83.63203788935341,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 36.80999411517428,
+        "lng": 83.63841959318987,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 4，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_004",
+      "source": "baidu_api",
+      "input": {
+        "lat": 35.87789684548778,
+        "lng": 121.52356147304832,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 35.883775633622314,
+        "lng": 121.53009496709605,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 5，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_005",
+      "source": "baidu_api",
+      "input": {
+        "lat": 29.650185089765813,
+        "lng": 96.99995306650031,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 29.65604318170801,
+        "lng": 97.00650707550093,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 6，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_008",
+      "source": "baidu_api",
+      "input": {
+        "lat": 37.94034435925567,
+        "lng": 96.3315083225114,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 37.946373571214025,
+        "lng": 96.33801562354527,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 9，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_010",
+      "source": "baidu_api",
+      "input": {
+        "lat": 20.375459043160433,
+        "lng": 117.70410621263402,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 20.38169350398438,
+        "lng": 117.71054615155504,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 11，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_011",
+      "source": "baidu_api",
+      "input": {
+        "lat": 45.06078996151464,
+        "lng": 112.6750950013296,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 45.06711659271438,
+        "lng": 112.6814634844183,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 12，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_012",
+      "source": "baidu_api",
+      "input": {
+        "lat": 34.06229476790388,
+        "lng": 110.57367909877068,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 34.067976339702156,
+        "lng": 110.58026045149943,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 13，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_014",
+      "source": "baidu_api",
+      "input": {
+        "lat": 37.564989241903234,
+        "lng": 113.81123514927417,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 37.57068475574907,
+        "lng": 113.8178410883246,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 15，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_016",
+      "source": "baidu_api",
+      "input": {
+        "lat": 33.28025505522452,
+        "lng": 111.59735334906927,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 33.28659154890677,
+        "lng": 111.6037709336418,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 17，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_018",
+      "source": "baidu_api",
+      "input": {
+        "lat": 42.19123518560075,
+        "lng": 95.81560848311481,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 42.196950831498754,
+        "lng": 95.82222156764419,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 19，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_019",
+      "source": "baidu_api",
+      "input": {
+        "lat": 23.878624109954764,
+        "lng": 107.02866262120057,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 23.884889950684713,
+        "lng": 107.03510183549456,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 20，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_021",
+      "source": "baidu_api",
+      "input": {
+        "lat": 25.88005595640655,
+        "lng": 114.47338077725237,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 25.886375130532866,
+        "lng": 114.47979083053166,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 22，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_022",
+      "source": "baidu_api",
+      "input": {
+        "lat": 22.048868915324526,
+        "lng": 106.70246954616253,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 22.054987846385803,
+        "lng": 106.70892458359057,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 23，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_024",
+      "source": "baidu_api",
+      "input": {
+        "lat": 47.79940096501107,
+        "lng": 124.38046023217247,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 47.80503425439772,
+        "lng": 124.38712004070945,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 25，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_025",
+      "source": "baidu_api",
+      "input": {
+        "lat": 30.272415645030783,
+        "lng": 100.14133000819537,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 30.278121690075334,
+        "lng": 100.14793959633698,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 26，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_026",
+      "source": "baidu_api",
+      "input": {
+        "lat": 33.499062859623734,
+        "lng": 94.86118493212612,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 33.50478442062025,
+        "lng": 94.86780108545452,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 27，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_029",
+      "source": "baidu_api",
+      "input": {
+        "lat": 39.99675177435263,
+        "lng": 94.7272238849637,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 40.00253614080876,
+        "lng": 94.73383529894375,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 30，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_032",
+      "source": "baidu_api",
+      "input": {
+        "lat": 32.46094907495902,
+        "lng": 107.33630890460651,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 32.46663277338323,
+        "lng": 107.34290352301709,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 33，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_033",
+      "source": "baidu_api",
+      "input": {
+        "lat": 30.845321392236777,
+        "lng": 93.74489754808337,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 30.85139735660783,
+        "lng": 93.7513783439781,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 34，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_035",
+      "source": "baidu_api",
+      "input": {
+        "lat": 24.437805240957555,
+        "lng": 113.19202840165407,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 24.443765854341816,
+        "lng": 113.19852047545614,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 36，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_036",
+      "source": "baidu_api",
+      "input": {
+        "lat": 33.804530995097544,
+        "lng": 97.38779492461347,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 33.81025653855345,
+        "lng": 97.3943698829924,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 37，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_037",
+      "source": "baidu_api",
+      "input": {
+        "lat": 38.64959046316379,
+        "lng": 92.12281719912076,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 38.655492680708875,
+        "lng": 92.12936866231134,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 38，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_038",
+      "source": "baidu_api",
+      "input": {
+        "lat": 21.186617087550182,
+        "lng": 110.91525523792743,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 21.192525404852436,
+        "lng": 110.92176583639089,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 39，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_039",
+      "source": "baidu_api",
+      "input": {
+        "lat": 49.56147253024521,
+        "lng": 120.57549286801405,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 49.56757572217051,
+        "lng": 120.58195211741189,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 40，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_042",
+      "source": "baidu_api",
+      "input": {
+        "lat": 27.025277581811565,
+        "lng": 99.62746729799431,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 27.031322177968864,
+        "lng": 99.63397529318644,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 43，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_043",
+      "source": "baidu_api",
+      "input": {
+        "lat": 31.226831139861538,
+        "lng": 79.62558311070477,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 31.232609599029868,
+        "lng": 79.63219118014149,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 44，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_044",
+      "source": "baidu_api",
+      "input": {
+        "lat": 33.917995526830154,
+        "lng": 108.61268422875266,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 33.924247283719275,
+        "lng": 108.61908866072316,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 45，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_045",
+      "source": "baidu_api",
+      "input": {
+        "lat": 37.88000194460624,
+        "lng": 96.29503638767046,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 37.88571642009108,
+        "lng": 96.30163009170118,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 46，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_046",
+      "source": "baidu_api",
+      "input": {
+        "lat": 22.861192101019896,
+        "lng": 103.23367333077587,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 22.86713263151483,
+        "lng": 103.24018522255648,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 47，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_048",
+      "source": "baidu_api",
+      "input": {
+        "lat": 48.39582400858479,
+        "lng": 120.03783826655484,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 48.4016874618345,
+        "lng": 120.04441388759909,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 49，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_051",
+      "source": "baidu_api",
+      "input": {
+        "lat": 22.54358838846794,
+        "lng": 116.24555471008165,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 22.549505065274264,
+        "lng": 116.252055438919,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 52，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_052",
+      "source": "baidu_api",
+      "input": {
+        "lat": 37.31627336401913,
+        "lng": 102.42104025317354,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 37.32196522892287,
+        "lng": 102.427648392,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 53，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_053",
+      "source": "baidu_api",
+      "input": {
+        "lat": 22.5559660288469,
+        "lng": 110.15271725920121,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 22.562271909888732,
+        "lng": 110.159150343481,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 54，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_054",
+      "source": "baidu_api",
+      "input": {
+        "lat": 34.31593944196714,
+        "lng": 79.40783887468795,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 34.321910868810555,
+        "lng": 79.41434662505947,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 55，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_055",
+      "source": "baidu_api",
+      "input": {
+        "lat": 28.29473950056477,
+        "lng": 108.48358751218454,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 28.301054333416285,
+        "lng": 108.48998536092455,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 56，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_056",
+      "source": "baidu_api",
+      "input": {
+        "lat": 32.34599382466049,
+        "lng": 116.70738053048514,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 32.35166787300243,
+        "lng": 116.71396446208382,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 57，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_058",
+      "source": "baidu_api",
+      "input": {
+        "lat": 39.02513584181357,
+        "lng": 94.68992902960566,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 39.03138975453907,
+        "lng": 94.69634531681456,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 59，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_059",
+      "source": "baidu_api",
+      "input": {
+        "lat": 35.57724605248369,
+        "lng": 77.80298316630021,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 35.58310051851874,
+        "lng": 77.80955287512715,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 60，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_061",
+      "source": "baidu_api",
+      "input": {
+        "lat": 29.4971006462632,
+        "lng": 92.80176522320544,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 29.50293414040601,
+        "lng": 92.80829859484398,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 62，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_063",
+      "source": "baidu_api",
+      "input": {
+        "lat": 32.44531124730958,
+        "lng": 101.43380433576226,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 32.451255269987286,
+        "lng": 101.44033684509131,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 64，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_065",
+      "source": "baidu_api",
+      "input": {
+        "lat": 29.812837186789604,
+        "lng": 88.24467468948954,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 29.81865555197341,
+        "lng": 88.25124378638829,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 66，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_066",
+      "source": "baidu_api",
+      "input": {
+        "lat": 41.63617564616255,
+        "lng": 120.19155385030855,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 41.64187776184433,
+        "lng": 120.19815283146123,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 67，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_069",
+      "source": "baidu_api",
+      "input": {
+        "lat": 32.829135035349466,
+        "lng": 112.33785793958837,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 32.83533256728693,
+        "lng": 112.34429062289561,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 70，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_071",
+      "source": "baidu_api",
+      "input": {
+        "lat": 28.428121837199495,
+        "lng": 122.6992181226145,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 28.433751417841723,
+        "lng": 122.70579198340836,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 72，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_072",
+      "source": "baidu_api",
+      "input": {
+        "lat": 39.750397743312995,
+        "lng": 117.71644298122038,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 39.756751182545656,
+        "lng": 117.72284473648322,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 73，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_073",
+      "source": "baidu_api",
+      "input": {
+        "lat": 26.978420409328745,
+        "lng": 92.48024696221448,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 26.984279742000158,
+        "lng": 92.48676915635689,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 74，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_078",
+      "source": "baidu_api",
+      "input": {
+        "lat": 30.811502021432766,
+        "lng": 106.58051446543854,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 30.81764883881557,
+        "lng": 106.58695126706971,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 79，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_079",
+      "source": "baidu_api",
+      "input": {
+        "lat": 35.24269074112107,
+        "lng": 95.06783533711827,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 35.24871654840932,
+        "lng": 95.07430598314113,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 80，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_081",
+      "source": "baidu_api",
+      "input": {
+        "lat": 46.5130043584766,
+        "lng": 131.24072312534113,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 46.518816339804154,
+        "lng": 131.24727640360464,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 82，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_084",
+      "source": "baidu_api",
+      "input": {
+        "lat": 32.935050615462636,
+        "lng": 94.80192721435448,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 32.941335256275714,
+        "lng": 94.80833375272063,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 85，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_085",
+      "source": "baidu_api",
+      "input": {
+        "lat": 40.04345746205737,
+        "lng": 110.92785546048763,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 40.04918332626968,
+        "lng": 110.93443439170503,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 86，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_089",
+      "source": "baidu_api",
+      "input": {
+        "lat": 26.310367813974388,
+        "lng": 111.44382574083005,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 26.316266197462824,
+        "lng": 111.45037027704917,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 90，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_091",
+      "source": "baidu_api",
+      "input": {
+        "lat": 19.12626818612927,
+        "lng": 114.40684708946377,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 19.132005363524453,
+        "lng": 114.41340438261467,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 92，百度 API 验证"
+    },
+    {
+      "id": "baidu_gcj02_to_bd09_random_096",
+      "source": "baidu_api",
+      "input": {
+        "lat": 42.492500880592004,
+        "lng": 122.48940255997054,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 42.4984933779198,
+        "lng": 122.49591805051128,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 97，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_001",
+      "source": "baidu_api",
+      "input": {
+        "lat": 42.86184385341333,
+        "lng": 118.27994654722667,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 42.85610927879009,
+        "lng": 118.27333467958452,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 2，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_003",
+      "source": "baidu_api",
+      "input": {
+        "lat": 36.809994115187976,
+        "lng": 83.63841959318343,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 36.80377300281316,
+        "lng": 83.63203767741334,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 4，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_004",
+      "source": "baidu_api",
+      "input": {
+        "lat": 35.88377563369079,
+        "lng": 121.53009496707706,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 35.87789627770762,
+        "lng": 121.52356177217796,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 5，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_005",
+      "source": "baidu_api",
+      "input": {
+        "lat": 29.65604318166836,
+        "lng": 97.00650707551394,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 29.650185840314666,
+        "lng": 96.99995297118684,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 6，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_008",
+      "source": "baidu_api",
+      "input": {
+        "lat": 37.94637357125948,
+        "lng": 96.33801562352802,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 37.94034424374861,
+        "lng": 96.33150835210381,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 9，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_010",
+      "source": "baidu_api",
+      "input": {
+        "lat": 20.381693504034505,
+        "lng": 117.71054615154655,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 20.375459853421166,
+        "lng": 117.7041060006484,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 11，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_011",
+      "source": "baidu_api",
+      "input": {
+        "lat": 45.0671165927296,
+        "lng": 112.68146348441063,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 45.06079068739322,
+        "lng": 112.67509507895878,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 12，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_012",
+      "source": "baidu_api",
+      "input": {
+        "lat": 34.06797633968292,
+        "lng": 110.58026045150604,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 34.06229528246122,
+        "lng": 110.57367914734787,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 13，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_014",
+      "source": "baidu_api",
+      "input": {
+        "lat": 37.57068475572139,
+        "lng": 113.817841088335,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 37.5649901728923,
+        "lng": 113.8112351670514,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 15，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_016",
+      "source": "baidu_api",
+      "input": {
+        "lat": 33.28659154891502,
+        "lng": 111.60377093363876,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 33.28025531015642,
+        "lng": 111.59735346390877,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 17，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_018",
+      "source": "baidu_api",
+      "input": {
+        "lat": 42.19695083148806,
+        "lng": 95.82222156764765,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 42.191235468276545,
+        "lng": 95.81560808663488,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 19，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_019",
+      "source": "baidu_api",
+      "input": {
+        "lat": 23.88488995071621,
+        "lng": 107.03510183548833,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 23.878624622478874,
+        "lng": 107.0286622222287,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 20，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_021",
+      "source": "baidu_api",
+      "input": {
+        "lat": 25.886375130554534,
+        "lng": 114.47979083052633,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 25.88005654553397,
+        "lng": 114.47338081203729,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 22，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_022",
+      "source": "baidu_api",
+      "input": {
+        "lat": 22.0549878463344,
+        "lng": 106.70892458360116,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 22.04886822124591,
+        "lng": 106.7024696967181,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 23，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_024",
+      "source": "baidu_api",
+      "input": {
+        "lat": 47.80503425439927,
+        "lng": 124.38712004070806,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 47.799400812789166,
+        "lng": 124.38046009973768,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 25，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_025",
+      "source": "baidu_api",
+      "input": {
+        "lat": 30.27812169007871,
+        "lng": 100.14793959633583,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 30.27241550959587,
+        "lng": 100.1413300110266,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 26，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_026",
+      "source": "baidu_api",
+      "input": {
+        "lat": 33.50478442062317,
+        "lng": 94.86780108545412,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 33.499062800266096,
+        "lng": 94.86118512253965,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 27，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_029",
+      "source": "baidu_api",
+      "input": {
+        "lat": 40.00253614078137,
+        "lng": 94.73383529895482,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 39.996752768701654,
+        "lng": 94.72722338155872,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 30，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_032",
+      "source": "baidu_api",
+      "input": {
+        "lat": 32.466632773372105,
+        "lng": 107.34290352301933,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 32.46094928166952,
+        "lng": 107.33630849634608,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 33，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_033",
+      "source": "baidu_api",
+      "input": {
+        "lat": 30.851397356566686,
+        "lng": 93.75137834399266,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 30.845321095586623,
+        "lng": 93.74489756522313,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 34，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_035",
+      "source": "baidu_api",
+      "input": {
+        "lat": 24.443765854279423,
+        "lng": 113.19852047546912,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 24.437805095562315,
+        "lng": 113.19202840786008,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 36，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_036",
+      "source": "baidu_api",
+      "input": {
+        "lat": 33.810256538571764,
+        "lng": 97.39436988298573,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 33.80453051065778,
+        "lng": 97.38779500474114,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 37，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_037",
+      "source": "baidu_api",
+      "input": {
+        "lat": 38.6554926807479,
+        "lng": 92.12936866229616,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 38.649589804953465,
+        "lng": 92.1228175727422,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 38，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_038",
+      "source": "baidu_api",
+      "input": {
+        "lat": 21.192525404794427,
+        "lng": 110.9217658364013,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 21.186617248226018,
+        "lng": 110.91525511521823,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 39，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_039",
+      "source": "baidu_api",
+      "input": {
+        "lat": 49.5675757222393,
+        "lng": 120.58195211738536,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 49.561473229708255,
+        "lng": 120.57549246404463,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 40，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_042",
+      "source": "baidu_api",
+      "input": {
+        "lat": 27.03132217792081,
+        "lng": 99.6339752931997,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 27.02527770281032,
+        "lng": 99.62746725338351,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 43，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_043",
+      "source": "baidu_api",
+      "input": {
+        "lat": 31.232609599038867,
+        "lng": 79.63219118013814,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 31.226830761149035,
+        "lng": 79.62558330180752,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 44，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_044",
+      "source": "baidu_api",
+      "input": {
+        "lat": 33.92424728368352,
+        "lng": 108.61908866073364,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 33.917994570799166,
+        "lng": 108.61268468822382,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 45，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_045",
+      "source": "baidu_api",
+      "input": {
+        "lat": 37.885716420079206,
+        "lng": 96.3016300917052,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 37.880002250040754,
+        "lng": 96.29503610482243,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 46，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_046",
+      "source": "baidu_api",
+      "input": {
+        "lat": 22.86713263146352,
+        "lng": 103.24018522256708,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 22.861192276797482,
+        "lng": 103.233673228182,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 47，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_048",
+      "source": "baidu_api",
+      "input": {
+        "lat": 48.40168746176972,
+        "lng": 120.0444138876247,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 48.395825298983944,
+        "lng": 120.03783770053872,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 49，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_051",
+      "source": "baidu_api",
+      "input": {
+        "lat": 22.549505065338646,
+        "lng": 116.25205543890702,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 22.543588386402458,
+        "lng": 116.24555476837173,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 52，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_052",
+      "source": "baidu_api",
+      "input": {
+        "lat": 37.321965228926075,
+        "lng": 102.42764839200011,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 37.31627337257946,
+        "lng": 102.42104058641513,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 53，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_053",
+      "source": "baidu_api",
+      "input": {
+        "lat": 22.562271909910958,
+        "lng": 110.15915034347718,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 22.55596639869977,
+        "lng": 110.15271686323379,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 54，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_054",
+      "source": "baidu_api",
+      "input": {
+        "lat": 34.32191086884163,
+        "lng": 79.41434662504723,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 34.315939357541815,
+        "lng": 79.40783894303043,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 55，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_055",
+      "source": "baidu_api",
+      "input": {
+        "lat": 28.30105433340559,
+        "lng": 108.48998536092758,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 28.294739158968742,
+        "lng": 108.48358751487336,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 56，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_056",
+      "source": "baidu_api",
+      "input": {
+        "lat": 32.35166787302726,
+        "lng": 116.7139644620759,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 32.34599315468941,
+        "lng": 116.7073803783505,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 57，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_058",
+      "source": "baidu_api",
+      "input": {
+        "lat": 39.031389754517406,
+        "lng": 94.69634531682382,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 39.025135200733764,
+        "lng": 94.68992922321331,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 59，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_059",
+      "source": "baidu_api",
+      "input": {
+        "lat": 35.58310051849524,
+        "lng": 77.80955287513665,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 35.57724665134286,
+        "lng": 77.80298272670835,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 60，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_061",
+      "source": "baidu_api",
+      "input": {
+        "lat": 29.502934140371746,
+        "lng": 92.80829859485524,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 29.497101062001946,
+        "lng": 92.80176515678552,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 62，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_063",
+      "source": "baidu_api",
+      "input": {
+        "lat": 32.45125526993774,
+        "lng": 101.44033684510636,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 32.445311742093494,
+        "lng": 101.43380413333688,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 64，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_065",
+      "source": "baidu_api",
+      "input": {
+        "lat": 29.818655551945742,
+        "lng": 88.25124378639669,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 29.8128378177069,
+        "lng": 88.24467428987609,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 66，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_066",
+      "source": "baidu_api",
+      "input": {
+        "lat": 41.64187776188494,
+        "lng": 120.19815283144857,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 41.636174679333465,
+        "lng": 120.19155450824312,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 67，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_069",
+      "source": "baidu_api",
+      "input": {
+        "lat": 32.83533256723702,
+        "lng": 112.34429062290923,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 32.82913413213094,
+        "lng": 112.3378583943452,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 70，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_071",
+      "source": "baidu_api",
+      "input": {
+        "lat": 28.43375141783888,
+        "lng": 122.70579198340981,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 28.428121963369374,
+        "lng": 122.69921841473196,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 72，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_072",
+      "source": "baidu_api",
+      "input": {
+        "lat": 39.75675118255819,
+        "lng": 117.72284473647898,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 39.75039808786279,
+        "lng": 117.71644287662147,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 73，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_073",
+      "source": "baidu_api",
+      "input": {
+        "lat": 26.984279742036748,
+        "lng": 92.4867691563466,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 26.978420145465385,
+        "lng": 92.48024710416033,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 74，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_078",
+      "source": "baidu_api",
+      "input": {
+        "lat": 30.817648838766758,
+        "lng": 106.5869512670839,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 30.811501088492996,
+        "lng": 106.58051472195662,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 79，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_079",
+      "source": "baidu_api",
+      "input": {
+        "lat": 35.24871654836526,
+        "lng": 95.074305983157,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 35.24269030908081,
+        "lng": 95.06783550802523,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 80，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_081",
+      "source": "baidu_api",
+      "input": {
+        "lat": 46.51881633987823,
+        "lng": 131.2472764035771,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 46.51300333522858,
+        "lng": 131.24072332503448,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 82，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_084",
+      "source": "baidu_api",
+      "input": {
+        "lat": 32.941335256270946,
+        "lng": 94.8083337527212,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 32.93505057337834,
+        "lng": 94.80192753457905,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 85，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_085",
+      "source": "baidu_api",
+      "input": {
+        "lat": 40.049183326233795,
+        "lng": 110.93443439171753,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 40.04345824313397,
+        "lng": 110.92785507394899,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 86，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_089",
+      "source": "baidu_api",
+      "input": {
+        "lat": 26.316266197520402,
+        "lng": 111.45037027703557,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 26.310367074093968,
+        "lng": 111.44382591369099,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 90，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_091",
+      "source": "baidu_api",
+      "input": {
+        "lat": 19.132005363483703,
+        "lng": 114.41340438262102,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 19.126268805296515,
+        "lng": 114.40684677725,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 92，百度 API 验证"
+    },
+    {
+      "id": "baidu_bd09_to_gcj02_random_096",
+      "source": "baidu_api",
+      "input": {
+        "lat": 42.49849337799349,
+        "lng": 122.4959180504869,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 42.49250058480421,
+        "lng": 122.48940266918108,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.0001,
+      "note": "随机点 97，百度 API 验证"
+    },
+    {
+      "id": "baidu_wgs84_to_bd09_beijing_tiananmen",
+      "source": "baidu_api",
+      "input": {
+        "lat": 39.908823,
+        "lng": 116.39747,
+        "crs": "WGS84"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 39.91657014842986,
+        "lng": 116.4100919504606,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "北京天安门，百度 API 验证"
+    },
+    {
+      "id": "baidu_wgs84_to_bd09_shanghai_people_square",
+      "source": "baidu_api",
+      "input": {
+        "lat": 31.2304,
+        "lng": 121.4737,
+        "crs": "WGS84"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 31.23431468323972,
+        "lng": 121.48478651353904,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "上海人民广场，百度 API 验证"
+    },
+    {
+      "id": "baidu_wgs84_to_bd09_shenzhen_civic_center",
+      "source": "baidu_api",
+      "input": {
+        "lat": 22.543096,
+        "lng": 114.057865,
+        "crs": "WGS84"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 22.546041689492622,
+        "lng": 114.06953367508059,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "深圳市民中心，百度 API 验证"
+    },
+    {
+      "id": "baidu_wgs84_to_bd09_guangzhou_canton_tower",
+      "source": "baidu_api",
+      "input": {
+        "lat": 23.1085,
+        "lng": 113.3196,
+        "crs": "WGS84"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 23.111652283574536,
+        "lng": 113.33155910825971,
+        "crs": "BD09"
+      },
+      "tolerance": 0.0001,
+      "note": "广州塔，百度 API 验证"
+    }
+  ],
+  "distance": []
+}

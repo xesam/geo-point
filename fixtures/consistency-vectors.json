@@ -1,0 +1,237 @@
+{
+  "version": "1.0.0",
+  "generatedFrom": "tools/generate-canonical-vectors.mjs",
+  "coordinatePrecision": "double",
+  "constants": {
+    "wgs84ToGcj02": {
+      "a": 6378245,
+      "ee": 0.006693421622965943
+    },
+    "gcj02ToBd09": {
+      "x_pi": 52.35987755982988
+    },
+    "haversine": {
+      "earthRadiusMeters": 6378137
+    }
+  },
+  "transform": [
+    {
+      "id": "wgs84_to_gcj02_beijing_tiananmen",
+      "input": {
+        "lat": 39.908823,
+        "lng": 116.39747,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 39.91022649807321,
+        "lng": 116.4037135824225,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.000001
+    },
+    {
+      "id": "gcj02_to_wgs84_beijing_tiananmen",
+      "input": {
+        "lat": 39.91022649807321,
+        "lng": 116.4037135824225,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "WGS84",
+      "expected": {
+        "lat": 39.90882240423745,
+        "lng": 116.39746964839028,
+        "crs": "WGS84"
+      },
+      "tolerance": 0.000001
+    },
+    {
+      "id": "gcj02_to_bd09_shanghai_people_square",
+      "input": {
+        "lat": 31.22845773757727,
+        "lng": 121.47822305927693,
+        "crs": "GCJ02"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 31.234310593689997,
+        "lng": 121.484781468503,
+        "crs": "BD09"
+      },
+      "tolerance": 0.000001
+    },
+    {
+      "id": "bd09_to_gcj02_shanghai_people_square",
+      "input": {
+        "lat": 31.234310593689997,
+        "lng": 121.484781468503,
+        "crs": "BD09"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 31.22845875293493,
+        "lng": 121.47822281170295,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0.000001
+    },
+    {
+      "id": "wgs84_to_bd09_shenzhen_civic_center",
+      "input": {
+        "lat": 22.543096,
+        "lng": 114.057865,
+        "crs": "WGS84"
+      },
+      "targetCRS": "BD09",
+      "expected": {
+        "lat": 22.546037398720113,
+        "lng": 114.06952896308195,
+        "crs": "BD09"
+      },
+      "tolerance": 0.000001
+    },
+    {
+      "id": "bd09_to_wgs84_guangzhou_canton_tower",
+      "input": {
+        "lat": 23.111647953317377,
+        "lng": 113.33155439699799,
+        "crs": "BD09"
+      },
+      "targetCRS": "WGS84",
+      "expected": {
+        "lat": 23.108491313294753,
+        "lng": 113.31958873379759,
+        "crs": "WGS84"
+      },
+      "tolerance": 0.000001
+    },
+    {
+      "id": "wgs84_to_gcj02_tokyo_station_out_of_china_noop",
+      "input": {
+        "lat": 35.681236,
+        "lng": 139.767125,
+        "crs": "WGS84"
+      },
+      "targetCRS": "GCJ02",
+      "expected": {
+        "lat": 35.681236,
+        "lng": 139.767125,
+        "crs": "GCJ02"
+      },
+      "tolerance": 0
+    },
+    {
+      "id": "wgs84_to_wgs84_identity_shanghai_people_square",
+      "input": {
+        "lat": 31.2304,
+        "lng": 121.4737,
+        "crs": "WGS84"
+      },
+      "targetCRS": "WGS84",
+      "expected": {
+        "lat": 31.2304,
+        "lng": 121.4737,
+        "crs": "WGS84"
+      },
+      "tolerance": 0
+    }
+  ],
+  "distance": [
+    {
+      "id": "wgs84_shanghai_people_square_to_beijing_tiananmen",
+      "pointA": {
+        "lat": 31.2304,
+        "lng": 121.4737,
+        "crs": "WGS84"
+      },
+      "pointB": {
+        "lat": 39.908823,
+        "lng": 116.39747,
+        "crs": "WGS84"
+      },
+      "expectedMeters": 1069348.7973228956,
+      "toleranceMeters": 1
+    },
+    {
+      "id": "mixed_crs_shanghai_wgs84_to_beijing_bd09",
+      "pointA": {
+        "lat": 31.2304,
+        "lng": 121.4737,
+        "crs": "WGS84"
+      },
+      "pointB": {
+        "lat": 39.9165658186413,
+        "lng": 116.41008645442567,
+        "crs": "BD09"
+      },
+      "expectedMeters": 1069348.7008017246,
+      "toleranceMeters": 1
+    },
+    {
+      "id": "mixed_crs_shenzhen_gcj02_to_guangzhou_bd09",
+      "pointA": {
+        "lat": 22.54037875229225,
+        "lng": 114.06297895739921,
+        "crs": "GCJ02"
+      },
+      "pointB": {
+        "lat": 23.111647953317377,
+        "lng": 113.33155439699799,
+        "crs": "BD09"
+      },
+      "expectedMeters": 98484.40570602306,
+      "toleranceMeters": 1
+    }
+  ],
+  "errors": [
+    {
+      "id": "invalid_latitude_overflow",
+      "input": {
+        "lat": 91,
+        "lng": 121.4737,
+        "crs": "WGS84"
+      },
+      "expectedName": "InvalidGeoPointError",
+      "expectedCode": "INVALID_GEO_POINT"
+    },
+    {
+      "id": "invalid_longitude_underflow",
+      "input": {
+        "lat": 31.2304,
+        "lng": -181,
+        "crs": "WGS84"
+      },
+      "expectedName": "InvalidGeoPointError",
+      "expectedCode": "INVALID_GEO_POINT"
+    },
+    {
+      "id": "unsupported_crs_epsg3857",
+      "input": {
+        "lat": 31.2304,
+        "lng": 121.4737,
+        "crs": "EPSG3857"
+      },
+      "expectedName": "UnsupportedCRSError",
+      "expectedCode": "UNSUPPORTED_CRS"
+    },
+    {
+      "id": "missing_crs_field",
+      "input": {
+        "lat": 31.2304,
+        "lng": 121.4737
+      },
+      "expectedName": "UnsupportedCRSError",
+      "expectedCode": "UNSUPPORTED_CRS"
+    },
+    {
+      "id": "nan_latitude",
+      "input": {
+        "lat": "NaN",
+        "lng": 121.4737,
+        "crs": "WGS84"
+      },
+      "expectedName": "InvalidGeoPointError",
+      "expectedCode": "INVALID_GEO_POINT"
+    }
+  ]
+}

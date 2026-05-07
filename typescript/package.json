@@ -1,0 +1,45 @@
+{
+  "name": "geo-point-kit",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Lightweight coordinate library for WGS84/GCJ02/BD09 transforms and distance calculation",
+  "author": "xesam",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xesam/geo-point.git",
+    "directory": "typescript"
+  },
+  "keywords": [
+    "wgs84",
+    "gcj02",
+    "bd09",
+    "coordinate",
+    "transform",
+    "china",
+    "geopoint"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "node --experimental-strip-types --test test/**/*.test.ts",
+    "prepublishOnly": "pnpm run build"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3"
+  }
+}
